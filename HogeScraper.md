@@ -8,6 +8,6 @@ HogeScraper is a utility for scraping smart contracts on a number of blockchains
 
 [Contracts](https://github.com/Durendal/HogeScraper/wiki/)
 
-[Price](https://github.com/Durendal/HogeScraper/wiki/)
+[Price](Price)
 
 [Exceptions](https://github.com/Durendal/HogeScraper/wiki/)
